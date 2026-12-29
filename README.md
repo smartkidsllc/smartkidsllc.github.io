@@ -21,10 +21,18 @@ The repo holds the source code for the SmartKids Docs. If you want to contribute
 3. Make sure that you have a copy of this repo on your computer. If you aren’t sure how to do this, then please take a look at [this guide](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository
 ).
 
-4. Change directory into the root of the repo by running this command:
+4. Change directory into the root of the repo.
+
+    If you’re using Windows Command Prompt (`cmd.exe`), use `/d` to switch drives as well as directories.
 
     ```
-    cd <path-to-smartkidsllc.github.io-repo>
+    cd /d "<path-to-smartkidsllc.github.io-repo>"
+    ```
+
+    In PowerShell or a Unix shell, use the following command.
+
+    ```
+    cd "<path-to-smartkidsllc.github.io-repo>"
     ```
 
 5. Make sure that Corepack is enabled.
